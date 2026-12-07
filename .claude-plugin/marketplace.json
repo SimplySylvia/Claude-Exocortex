@@ -1,0 +1,33 @@
+{
+  "name": "exocortex",
+  "description": "Sylvia Hart's Claude Code plugins: tools for building, understanding and improving software with AI.",
+  "owner": {
+    "name": "Sylvia Hart"
+  },
+  "plugins": [
+    {
+      "name": "quorum",
+      "source": {
+        "source": "github",
+        "repo": "SimplySylvia/Claude-Quorum"
+      },
+      "description": "Checks Claude Code's work at every stage, with separate agents that have to agree: reviewed specs and plans, fresh-context code review with a verifier vote, a blind user test, and hooks that block \"done\" until checks pass."
+    },
+    {
+      "name": "application-explainer",
+      "source": {
+        "source": "github",
+        "repo": "SimplySylvia/Claude-Application-Explainer"
+      },
+      "description": "Builds self-contained HTML guides verified against the code: a Product & Engineering Guide for any application repo, or a topic guide to one technology and how the app uses it."
+    },
+    {
+      "name": "whorl",
+      "source": {
+        "source": "github",
+        "repo": "SimplySylvia/Claude-Whorl"
+      },
+      "description": "Pre-release. Zoomable map of an app's logic loops with deterministic bad-logic findings, plus agents that triage and fix them with receipts."
+    }
+  ]
+}
