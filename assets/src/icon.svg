@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Exocortex marketplace icon: an outer shell around a small network, with one node outside the shell
+       wired in through its gap: the exocortex. Flat, sized like the Claude-Quorum and Claude-Whorl icons.
+       Render to .claude-plugin/icon.png at 512 x 512. -->
+  <rect width="512" height="512" fill="#12101f"/>
+  <path d="M374.2 348.3A150 150 0 1 1 374.2 163.7" fill="none" stroke="#22e6d2" stroke-width="44" stroke-linecap="round"/>
+  <path d="M250 256L190 194" stroke="#22e6d2" stroke-width="16" stroke-linecap="round"/>
+  <path d="M250 256L190 318" stroke="#22e6d2" stroke-width="16" stroke-linecap="round"/>
+  <path d="M250 256L406 256" stroke="#ff3d9a" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="190" cy="194" r="24" fill="#22e6d2"/>
+  <circle cx="190" cy="318" r="24" fill="#22e6d2"/>
+  <circle cx="250" cy="256" r="34" fill="#22e6d2"/>
+  <circle cx="406" cy="256" r="28" fill="#ff3d9a"/>
+</svg>
