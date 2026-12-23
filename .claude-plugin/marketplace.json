@@ -1,33 +1,62 @@
 {
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "exocortex",
-  "description": "Sylvia Hart's Claude Code plugins: tools for building, understanding and improving software with AI.",
+  "description": "The Exocortex plugins for Claude Code: build with proof, understand a codebase, and see how it fits together.",
   "owner": {
-    "name": "Sylvia Hart"
+    "name": "Sylvia Hart",
+    "url": "https://github.com/SimplySylvia"
   },
   "plugins": [
     {
       "name": "quorum",
+      "displayName": "Quorum",
       "source": {
         "source": "github",
         "repo": "SimplySylvia/Claude-Quorum"
       },
-      "description": "Checks Claude Code's work at every stage, with separate agents that have to agree: reviewed specs and plans, fresh-context code review with a verifier vote, a blind user test, and hooks that block \"done\" until checks pass."
+      "description": "Checks Claude Code's work at every stage, with separate agents that have to agree: reviewed specs and plans, fresh-context code review with a verifier vote, a blind user test, and hooks that block \"done\" until checks pass.",
+      "author": {
+        "name": "Sylvia Hart"
+      },
+      "homepage": "https://github.com/SimplySylvia/Claude-Quorum",
+      "repository": "https://github.com/SimplySylvia/Claude-Quorum",
+      "license": "MIT",
+      "category": "build",
+      "keywords": ["code-review", "verification", "multi-agent", "hooks", "testing", "quality"]
     },
     {
       "name": "application-explainer",
+      "displayName": "Application Explainer",
       "source": {
         "source": "github",
         "repo": "SimplySylvia/Claude-Application-Explainer"
       },
-      "description": "Builds self-contained HTML guides verified against the code: a Product & Engineering Guide for any application repo, or a topic guide to one technology and how the app uses it."
+      "description": "Builds self-contained HTML guides verified against the code: a Product & Engineering Guide for any application repo, or a topic guide to one technology and how the app uses it.",
+      "author": {
+        "name": "Sylvia Hart"
+      },
+      "homepage": "https://github.com/SimplySylvia/Claude-Application-Explainer",
+      "repository": "https://github.com/SimplySylvia/Claude-Application-Explainer",
+      "license": "MIT",
+      "category": "docs",
+      "keywords": ["documentation", "onboarding", "architecture", "guide", "topic-guide"]
     },
     {
       "name": "whorl",
+      "displayName": "Whorl",
       "source": {
         "source": "github",
         "repo": "SimplySylvia/Claude-Whorl"
       },
-      "description": "Pre-release. Zoomable map of an app's logic loops with deterministic bad-logic findings, plus agents that triage and fix them with receipts."
+      "description": "In development: opens a sample map today, and can't map your own code yet. Draws a codebase as a map you can zoom, from the whole system down to a line of code, and marks problems where they are. It never changes your code.",
+      "author": {
+        "name": "Sylvia Hart"
+      },
+      "homepage": "https://github.com/SimplySylvia/Claude-Whorl",
+      "repository": "https://github.com/SimplySylvia/Claude-Whorl",
+      "license": "MIT",
+      "category": "map",
+      "keywords": ["code-map", "visualization", "architecture", "static-analysis"]
     }
   ]
 }

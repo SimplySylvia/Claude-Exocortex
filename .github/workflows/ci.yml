@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  # The plugins live in other repositories, so a change there can break an install with no commit here.
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  marketplace:
+    name: validate + install every plugin
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+      - name: shellcheck
+        run: shellcheck assets/src/check-installs.sh
+      - name: Validate the marketplace
+        run: claude plugin validate --strict .
+      - name: Install every plugin
+        run: assets/src/check-installs.sh
