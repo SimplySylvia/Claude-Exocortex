@@ -90,7 +90,7 @@ that can't be verified is left out.
   <a href="https://github.com/SimplySylvia/Claude-Application-Explainer"><img src="https://raw.githubusercontent.com/SimplySylvia/Claude-Application-Explainer/main/docs/images/guide-engineering.png" alt="Engineering page of a generated guide, showing an architecture diagram" width="820"></a>
 </p>
 
-- **Needs** Python 3.9 or later.
+- **Needs** Python 3.9 or later, and Google Chrome or Chromium for the final checks.
 - **Start with** a request such as "Build an onboarding guide for this repo for new engineers", or
   `/topic-explainer <technology>`.
 - **Read more** in [Claude-Application-Explainer](https://github.com/SimplySylvia/Claude-Application-Explainer), or
