@@ -21,22 +21,25 @@ install the ones you want.**
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="#quorum"><img src="https://raw.githubusercontent.com/SimplySylvia/Claude-Quorum/main/.claude-plugin/icon.png" alt="Quorum icon" width="96"></a>
-      <h3>Quorum</h3>
+      <a href="https://github.com/SimplySylvia/Claude-Quorum"><img src="https://raw.githubusercontent.com/SimplySylvia/Claude-Quorum/main/.claude-plugin/icon.png" alt="Quorum icon" width="96"></a>
+      <h3><a href="https://github.com/SimplySylvia/Claude-Quorum">Quorum</a></h3>
       <p><b>Build with proof.</b><br>Takes a task from spec to pull request, checked at every stage by separate agents that have to agree.</p>
       <p><code>quorum@exocortex</code><br><sub>Released</sub></p>
+      <p><a href="https://github.com/SimplySylvia/Claude-Quorum">View on GitHub</a></p>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="#application-explainer"><img src="https://raw.githubusercontent.com/SimplySylvia/Claude-Application-Explainer/main/.claude-plugin/icon.png" alt="Application Explainer icon" width="96"></a>
-      <h3>Application Explainer</h3>
+      <a href="https://github.com/SimplySylvia/Claude-Application-Explainer"><img src="https://raw.githubusercontent.com/SimplySylvia/Claude-Application-Explainer/main/.claude-plugin/icon.png" alt="Application Explainer icon" width="96"></a>
+      <h3><a href="https://github.com/SimplySylvia/Claude-Application-Explainer">Application Explainer</a></h3>
       <p><b>Understand what you have.</b><br>Builds a guide to an application in one HTML file, with its claims checked against the code.</p>
       <p><code>application-explainer@exocortex</code><br><sub>Released</sub></p>
+      <p><a href="https://github.com/SimplySylvia/Claude-Application-Explainer">View on GitHub</a></p>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="#whorl"><img src="https://raw.githubusercontent.com/SimplySylvia/Claude-Whorl/main/.claude-plugin/icon.png" alt="Whorl icon" width="96"></a>
-      <h3>Whorl</h3>
+      <a href="https://github.com/SimplySylvia/Claude-Whorl"><img src="https://raw.githubusercontent.com/SimplySylvia/Claude-Whorl/main/.claude-plugin/icon.png" alt="Whorl icon" width="96"></a>
+      <h3><a href="https://github.com/SimplySylvia/Claude-Whorl">Whorl</a></h3>
       <p><b>See how it fits together.</b><br>Draws your codebase as a map, from the whole system down to a line of code.</p>
       <p><code>whorl@exocortex</code><br><sub>In development</sub></p>
+      <p><a href="https://github.com/SimplySylvia/Claude-Whorl">View on GitHub</a></p>
     </td>
   </tr>
 </table>
@@ -66,6 +69,8 @@ From a shell, the same commands start with `claude plugin` in place of `/plugin`
 
 ## Quorum
 
+**Repository: [SimplySylvia/Claude-Quorum](https://github.com/SimplySylvia/Claude-Quorum)**
+
 Quorum checks Claude Code's work at every stage. The spec and the plan are reviewed before any code exists, a blind
 user tries the build, fresh-context reviewers check the code and a voter drops weak findings, and hooks block "done"
 until the checks pass.
@@ -76,10 +81,11 @@ until the checks pass.
 
 - **Needs** `bash`, `git` and `jq`.
 - **Start with** `/quorum:init-pipeline` once in your repo, then `/quorum:run <what to build>`.
-- **Read more** in [Claude-Quorum](https://github.com/SimplySylvia/Claude-Quorum), which has
-  [guides](https://github.com/SimplySylvia/Claude-Quorum#guides) to every command.
+- **Read more** in the [guides](https://github.com/SimplySylvia/Claude-Quorum#guides) to every command.
 
 ## Application Explainer
+
+**Repository: [SimplySylvia/Claude-Application-Explainer](https://github.com/SimplySylvia/Claude-Application-Explainer)**
 
 Application Explainer turns an application repo into a searchable Product & Engineering Guide in a single HTML file:
 product overview, features, architecture diagrams, tech stack, local development, testing and a glossary. It can also
@@ -93,10 +99,11 @@ that can't be verified is left out.
 - **Needs** Python 3.9 or later, and Google Chrome or Chromium for the final checks.
 - **Start with** a request such as "Build an onboarding guide for this repo for new engineers", or
   `/topic-explainer <technology>`.
-- **Read more** in [Claude-Application-Explainer](https://github.com/SimplySylvia/Claude-Application-Explainer), or
-  open the [live demo](https://simplysylvia.github.io/Claude-Application-Explainer/demo/).
+- **See one** in the [live demo](https://simplysylvia.github.io/Claude-Application-Explainer/demo/).
 
 ## Whorl
+
+**Repository: [SimplySylvia/Claude-Whorl](https://github.com/SimplySylvia/Claude-Whorl)**
 
 Whorl draws your codebase as a map, so you can see how it works. Open a box to go from the system to a request, a
 function and then the code. Fixed rules mark problems on the map, with the lines behind each one. It never changes
@@ -108,8 +115,7 @@ your code.
 
 - **Status: in development.** It can't map your code yet, and the picture is a design mockup. `/whorl:open` opens the
   map of a sample shop to try.
-- **Read more** in [Claude-Whorl](https://github.com/SimplySylvia/Claude-Whorl), which has the
-  [status and plan](https://github.com/SimplySylvia/Claude-Whorl#status).
+- **Read more** in the [status and plan](https://github.com/SimplySylvia/Claude-Whorl#status).
 
 ## Which one do I want?
 
@@ -177,8 +183,11 @@ hold, check and trust while working with AI.
 
 ## Issues
 
-Report a bug in a plugin, or suggest a change to it, in that plugin's repository. Open an issue here for the
-marketplace itself, such as a plugin that won't install from `@exocortex`.
+Report a bug in a plugin, or suggest a change to it, in that plugin's repository:
+[Quorum](https://github.com/SimplySylvia/Claude-Quorum/issues),
+[Application Explainer](https://github.com/SimplySylvia/Claude-Application-Explainer/issues) or
+[Whorl](https://github.com/SimplySylvia/Claude-Whorl/issues). Open an issue here for the marketplace itself, such as a
+plugin that won't install from `@exocortex`.
 
 ## License
 
