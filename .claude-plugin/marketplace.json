@@ -25,13 +25,13 @@
       "keywords": ["code-review", "verification", "multi-agent", "hooks", "testing", "quality"]
     },
     {
-      "name": "application-explainer",
-      "displayName": "Application Explainer",
+      "name": "engram",
+      "displayName": "Engram",
       "source": {
         "source": "github",
         "repo": "SimplySylvia/Claude-Application-Explainer"
       },
-      "description": "Builds self-contained HTML guides verified against the code: a Product & Engineering Guide for any application repo, or a topic guide to one technology and how the app uses it.",
+      "description": "Builds self-contained HTML guides verified against the code, and keeps them true as it changes: a Product & Engineering Guide for any application repo, or a topic guide to one technology and how the app uses it. Called Application Explainer until 2.0.",
       "author": {
         "name": "Sylvia Hart"
       },
@@ -58,5 +58,8 @@
       "category": "map",
       "keywords": ["code-map", "visualization", "architecture", "static-analysis"]
     }
-  ]
+  ],
+  "renames": {
+    "application-explainer": "engram"
+  }
 }
