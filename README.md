@@ -13,7 +13,7 @@ install the ones you want.**
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
 </p>
 
-[Quick start](#quick-start) · [Quorum](#quorum) · [Application Explainer](#application-explainer) · [Whorl](#whorl) ·
+[Quick start](#quick-start) · [Quorum](#quorum) · [Engram](#engram) · [Whorl](#whorl) ·
 [Which one do I want?](#which-one-do-i-want) · [Updating](#updating) · [Maintaining](#maintaining-the-marketplace)
 
 </div>
@@ -28,10 +28,10 @@ install the ones you want.**
       <p><a href="https://github.com/SimplySylvia/Claude-Quorum">View on GitHub</a></p>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/SimplySylvia/Claude-Application-Explainer"><img src="https://raw.githubusercontent.com/SimplySylvia/Claude-Application-Explainer/main/.claude-plugin/icon.png" alt="Application Explainer icon" width="96"></a>
-      <h3><a href="https://github.com/SimplySylvia/Claude-Application-Explainer">Application Explainer</a></h3>
-      <p><b>Understand what you have.</b><br>Builds a guide to an application in one HTML file, with its claims checked against the code.</p>
-      <p><code>application-explainer@exocortex</code><br><sub>Released</sub></p>
+      <a href="https://github.com/SimplySylvia/Claude-Application-Explainer"><img src="https://raw.githubusercontent.com/SimplySylvia/Claude-Application-Explainer/main/.claude-plugin/icon.png" alt="Engram icon" width="96"></a>
+      <h3><a href="https://github.com/SimplySylvia/Claude-Application-Explainer">Engram</a></h3>
+      <p><b>Understand what you have.</b><br>Builds a guide to an application in one HTML file, checks its claims against the code, and keeps them true as it changes.</p>
+      <p><code>engram@exocortex</code><br><sub>Released</sub></p>
       <p><a href="https://github.com/SimplySylvia/Claude-Application-Explainer">View on GitHub</a></p>
     </td>
     <td align="center" valign="top" width="33%">
@@ -61,7 +61,7 @@ Then install what you want:
 
 ```
 /plugin install quorum@exocortex
-/plugin install application-explainer@exocortex
+/plugin install engram@exocortex
 /plugin install whorl@exocortex
 ```
 
@@ -83,14 +83,18 @@ until the checks pass.
 - **Start with** `/quorum:init-pipeline` once in your repo, then `/quorum:run <what to build>`.
 - **Read more** in the [guides](https://github.com/SimplySylvia/Claude-Quorum#guides) to every command.
 
-## Application Explainer
+## Engram
 
 **Repository: [SimplySylvia/Claude-Application-Explainer](https://github.com/SimplySylvia/Claude-Application-Explainer)**
 
-Application Explainer turns an application repo into a searchable Product & Engineering Guide in a single HTML file:
+Engram turns an application repo into a searchable Product & Engineering Guide in a single HTML file:
 product overview, features, architecture diagrams, tech stack, local development, testing and a glossary. It can also
 write a smaller guide to one technology and how the app uses it. Review agents fact-check every section, and anything
-that can't be verified is left out.
+that can't be verified is left out. After a commit, a script marks the statements it may have broken, and new wording
+goes in once you approve it.
+
+Engram was called Application Explainer until 2.0. If you installed it from here under that name, updating the
+marketplace moves you over.
 
 <p align="center">
   <a href="https://github.com/SimplySylvia/Claude-Application-Explainer"><img src="https://raw.githubusercontent.com/SimplySylvia/Claude-Application-Explainer/main/docs/images/guide-engineering.png" alt="Engineering page of a generated guide, showing an architecture diagram" width="820"></a>
@@ -124,8 +128,8 @@ your code.
 | A feature or a bug fix you want done properly, with proof | `quorum` |
 | A branch or pull request to review | `quorum` |
 | An effort too big for one task | `quorum` |
-| A new teammate who needs to learn the app | `application-explainer` |
-| A technology in your stack nobody has written up | `application-explainer` |
+| A new teammate who needs to learn the app | `engram` |
+| A technology in your stack nobody has written up | `engram` |
 | A codebase that's hard to picture as a whole | `whorl`, once it can map your code |
 
 ## Updating
@@ -142,7 +146,7 @@ You get a new copy only when a plugin's version number goes up.
 ### Already installed one from its own repository?
 
 Each plugin's repository is also a marketplace of its own, so you may have `quorum@quorum`,
-`application-explainer@application-explainer` or `whorl@whorl`. Those keep working and get the same releases. To move
+`engram@application-explainer` or `whorl@whorl`. Those keep working and get the same releases. To move
 one here, uninstall it first. With both copies on, only one copy's hooks run. For Quorum, in a shell:
 
 ```
@@ -185,7 +189,7 @@ hold, check and trust while working with AI.
 
 Report a bug in a plugin, or suggest a change to it, in that plugin's repository:
 [Quorum](https://github.com/SimplySylvia/Claude-Quorum/issues),
-[Application Explainer](https://github.com/SimplySylvia/Claude-Application-Explainer/issues) or
+[Engram](https://github.com/SimplySylvia/Claude-Application-Explainer/issues) or
 [Whorl](https://github.com/SimplySylvia/Claude-Whorl/issues). Open an issue here for the marketplace itself, such as a
 plugin that won't install from `@exocortex`.
 
